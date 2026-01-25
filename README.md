@@ -13,23 +13,35 @@ Each page triggers a distinct visual behaviour inspired by cognitive challenges 
 The system is implemented in Unity, using real-time text rendering, animation control, and state-based interaction logic. Projection mapping aligns digital content with the physical book surface, allowing each page to operate as a discrete interactive state rather than a step in a linear sequence. The technical setup is intentionally restrained, prioritising perceptual experience and temporal disruption over technical specta
 
 ## How to Run / Install
-1.Download the executable build from this repository.
-2.Connect the Arduino to the computer via USB.
-3.Make sure the Arduino is correctly assembled and flashed with the provided sketch.
-<img width="2198" height="1520" alt="接线图_1769351340543" src="https://github.com/user-attachments/assets/cf681a89-8d06-4c46-9749-06c2953b0854" />
-4.Launch the application after the Arduino is connected.
-5.The system will start automatically and respond to page-based interaction.
+1.Download and unzip the project files.
+2.Open the folder sketch_jan21a.
+3.Connect the Arduino to the computer via USB.
+4.Assemble the Arduino hardware according to the reference photos.
+<img width="2198" height="1520" alt="接线图_1769351340543" src="https://github.com/user-attachments/assets/8a8b5317-64b0-4a0a-b53e-7b66067e5580" />
+5.Open the Arduino sketch and select COM3 as the serial port.
+6.Upload the sketch to the Arduino.
+7.Close the Arduino IDE after uploading, but keep the Arduino connected and powered.
+8.Open My project.exe.
+9.The executable is the final runtime and will start the installation.
 
 ## Requirements
-*Tech stack, browser, OS, libs.*
+###Hardware
+Arduino Uno (or compatible board)
+USB cable for Arduino
+Computer running Windows
+Projector
+Physical blank book used as the interaction surface
+###Software
+Windows OS
+Arduino IDE
+Executable build (My project.exe)
+The Arduino components must be assembled according to the reference photos provided in this repository.
 
 ## Screenshots / Media
-*Include in-action visuals.*
+![IMG_4204](https://github.com/user-attachments/assets/e6f0090a-9fd0-495a-8123-1953deb8e1d8)![IMG_4206](https://github.com/user-attachments/assets/1b439835-7bd1-407a-b55f-30ab3eec0875)
+
 
 ## Credits / Acknowledgements
-*Who made it, references.*
-##License
-*What license is it made under, if any?* 
+Leda Qi
 
-## Contact / Links
-*GitHub repo link, website, demo URL.*
+
