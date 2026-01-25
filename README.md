@@ -33,16 +33,26 @@ The system is implemented in Unity, using real-time text rendering, animation co
 9.The executable is the final runtime and will start the installation.
 
 ## Requirements
-###Hardware
+### Hardware
+
 Arduino Uno (or compatible board)
+
 USB cable for Arduino
+
 Computer running Windows
+
 Projector
+
 Physical blank book used as the interaction surface
-###Software
+
+### Software
+
 Windows OS
+
 Arduino IDE
+
 Executable build (My project.exe)
+
 The Arduino components must be assembled according to the reference photos provided in this repository.
 
 ## Screenshots / Media
