@@ -14,14 +14,22 @@ The system is implemented in Unity, using real-time text rendering, animation co
 
 ## How to Run / Install
 1.Download and unzip the project files.
+
 2.Open the folder sketch_jan21a.
+
 3.Connect the Arduino to the computer via USB.
+
 4.Assemble the Arduino hardware according to the reference photos.
 <img width="2198" height="1520" alt="接线图_1769351340543" src="https://github.com/user-attachments/assets/8a8b5317-64b0-4a0a-b53e-7b66067e5580" />
+
 5.Open the Arduino sketch and select COM3 as the serial port.
+
 6.Upload the sketch to the Arduino.
+
 7.Close the Arduino IDE after uploading, but keep the Arduino connected and powered.
+
 8.Open My project.exe.
+
 9.The executable is the final runtime and will start the installation.
 
 ## Requirements
@@ -38,8 +46,8 @@ Executable build (My project.exe)
 The Arduino components must be assembled according to the reference photos provided in this repository.
 
 ## Screenshots / Media
-![IMG_4204](https://github.com/user-attachments/assets/e6f0090a-9fd0-495a-8123-1953deb8e1d8)![IMG_4206](https://github.com/user-attachments/assets/1b439835-7bd1-407a-b55f-30ab3eec0875)
-
+![IMG_4204](https://github.com/user-attachments/assets/e6f0090a-9fd0-495a-8123-1953deb8e1d8)
+![IMG_4205](https://github.com/user-attachments/assets/e44696ad-208e-4d3f-975a-502555db8d8d)
 
 ## Credits / Acknowledgements
 Leda Qi
