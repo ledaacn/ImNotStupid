@@ -15,7 +15,7 @@ The system is implemented in Unity, using real-time text rendering, animation co
 ## How to Run / Install
 1.Download and unzip the project files.
 
-2.Open the folder sketch_jan21a.
+2.Open the Arduino sketch file inside the sketch_jan21a folder.
 
 3.Connect the Arduino to the computer via USB.
 
@@ -35,9 +35,13 @@ The system is implemented in Unity, using real-time text rendering, animation co
 ## Requirements
 ### Hardware
 
-Arduino Uno (or compatible board)
+Arduino Uno
 
-USB cable for Arduino
+Arduino USB cable
+
+Jumper wires (for connecting components)
+
+Ultrasonic distance sensor
 
 Computer running Windows
 
