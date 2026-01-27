@@ -29,9 +29,16 @@ The system is implemented in Unity, using real-time text rendering, animation co
 
 7.Close the Arduino IDE after uploading, but keep the Arduino connected and powered.
 
-8.Open My project.exe.
+8.Connect the projector to the computer.
 
-9.The executable is the final runtime and will start the installation.
+9.Position the projector vertically above, projecting straight down onto the table surface.
+
+10.Place the blank book on the table so that the projection aligns with the book pages.
+
+11.Place the assembled Arduino to the left side of the book.
+
+12.Open My project.exe.
+
 
 ## Requirements
 ### Hardware
