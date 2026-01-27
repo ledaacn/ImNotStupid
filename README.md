@@ -3,7 +3,7 @@
 ## Short Description
 An interactive projection-based book that explores dyslexia through perceptual disruption and embodied reading.
 
-## Concept / Intent
+## Concept
 This project is an interactive projection-based book that explores dyslexic reading experiences through perceptual disruption. Dyslexia is one of the most common learning differences, yet it is frequently misunderstood and misjudged, particularly within educational contexts.
 
 The work intervenes directly in the act of reading. An ordinary-looking physical book functions as the primary interface, while projected text responds to page-turning and time-based interaction. Letters flicker, distort, repeat, or disappear, creating an unstable reading environment in which increased effort leads to increased confusion rather than clarity.
@@ -20,7 +20,8 @@ The system is implemented in Unity, using real-time text rendering, animation co
 3.Connect the Arduino to the computer via USB.
 
 4.Assemble the Arduino hardware according to the reference photos.
-<img width="2198" height="1520" alt="接线图_1769351340543" src="https://github.com/user-attachments/assets/8a8b5317-64b0-4a0a-b53e-7b66067e5580" />
+<img width="2520" height="1520" alt="接线图_1769512666656" src="https://github.com/user-attachments/assets/d93d9d73-cb4e-4d73-b4e6-3e4d12e2f3e7" />
+
 
 5.Open the Arduino sketch and select COM3 as the serial port.
 
