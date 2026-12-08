@@ -70,8 +70,7 @@ The Arduino components must be assembled according to the reference photos provi
 ## Screenshots / Media
 ![IMG_4204](https://github.com/user-attachments/assets/e6f0090a-9fd0-495a-8123-1953deb8e1d8)
 ![IMG_4205](https://github.com/user-attachments/assets/e44696ad-208e-4d3f-975a-502555db8d8d)
-![Uploading 截屏2026-12-08 20.40.07.png…]()
-![Uploading 截屏2026-12-08 20.39.53.png…]()
+
 
 ## Credits / Acknowledgements
 Leda Qi
